@@ -4,8 +4,8 @@
   "dashboardVersion": "v1.10.6",
   "siteUrl": "https://golfnow.atlassian.net",
   "jql": "fixVersion = \"v3001.123.0\" ORDER BY updated DESC",
-  "pulledAt": "2026-12-06T06:15:39.676Z",
-  "pulledAtDisplay": "Dec 6, 2026, 1:15 AM",
+  "pulledAt": "2026-12-06T06:40:40.211Z",
+  "pulledAtDisplay": "Dec 6, 2026, 1:40 AM",
   "total": 32,
   "issues": [
     {
@@ -2128,10 +2128,10 @@
     }
   ],
   "pullDiff": {
-    "previousPulledAt": "2026-12-06T05:50:40.808Z",
-    "previousPulledAtDisplay": "Dec 6, 2026, 12:50 AM",
-    "currentPulledAt": "2026-12-06T06:15:39.676Z",
-    "currentPulledAtDisplay": "Dec 6, 2026, 1:15 AM",
+    "previousPulledAt": "2026-12-06T06:15:39.676Z",
+    "previousPulledAtDisplay": "Dec 6, 2026, 1:15 AM",
+    "currentPulledAt": "2026-12-06T06:40:40.211Z",
+    "currentPulledAtDisplay": "Dec 6, 2026, 1:40 AM",
     "isBaseline": false,
     "added": [],
     "removed": [],
@@ -2139,6 +2139,17 @@
     "statusChanges": []
   },
   "pullHistory": [
+    {
+      "previousPulledAt": "2026-12-06T06:15:39.676Z",
+      "previousPulledAtDisplay": "Dec 6, 2026, 1:15 AM",
+      "currentPulledAt": "2026-12-06T06:40:40.211Z",
+      "currentPulledAtDisplay": "Dec 6, 2026, 1:40 AM",
+      "isBaseline": false,
+      "added": [],
+      "removed": [],
+      "updated": [],
+      "statusChanges": []
+    },
     {
       "previousPulledAt": "2026-12-06T05:50:40.808Z",
       "previousPulledAtDisplay": "Dec 6, 2026, 12:50 AM",
@@ -3970,17 +3981,6 @@
       "previousPulledAtDisplay": "Dec 3, 2026, 4:35 AM",
       "currentPulledAt": "2026-12-03T10:00:43.307Z",
       "currentPulledAtDisplay": "Dec 3, 2026, 5:00 AM",
-      "isBaseline": false,
-      "added": [],
-      "removed": [],
-      "updated": [],
-      "statusChanges": []
-    },
-    {
-      "previousPulledAt": "2026-12-03T09:10:42.083Z",
-      "previousPulledAtDisplay": "Dec 3, 2026, 4:10 AM",
-      "currentPulledAt": "2026-12-03T09:35:41.613Z",
-      "currentPulledAtDisplay": "Dec 3, 2026, 4:35 AM",
       "isBaseline": false,
       "added": [],
       "removed": [],
